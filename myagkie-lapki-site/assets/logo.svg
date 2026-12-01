@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-label="Логотип Мягкие лапки">
+<g fill="#78865A">
+<ellipse cx="30" cy="43" rx="11" ry="9"/>
+<ellipse cx="14" cy="25" rx="6" ry="8" transform="rotate(-25 14 25)"/>
+<ellipse cx="29" cy="17" rx="6" ry="8" transform="rotate(-8 29 17)"/>
+<ellipse cx="45" cy="23" rx="6" ry="8" transform="rotate(22 45 23)"/>
+</g>
+<path d="M66 21c-8 0-13 6-13 13 0 9 10 16 17 23 7-7 17-14 17-23 0-7-5-13-13-13-2 0-3 1-4 3-1-2-2-3-4-3z" fill="#9A6B4F"/>
+<text x="99" y="34" font-family="Georgia,serif" font-size="21" fill="#42513A" font-weight="bold">Мягкие</text>
+<text x="99" y="56" font-family="Georgia,serif" font-size="21" fill="#42513A" font-weight="bold">лапки</text>
+</svg>
